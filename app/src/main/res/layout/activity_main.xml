@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- top bar: name on the left; settings and a small info icon on the right -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="4dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/app_name"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium" />
+
+        <ImageButton
+            android:id="@+id/settings"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/settings"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_settings" />
+
+        <ImageButton
+            android:id="@+id/about"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:alpha="0.55"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/about"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_info" />
+    </LinearLayout>
+
+    <io.github.solutions418.frequencygenerator.WaveView
+        android:id="@+id/wave_view"
+        android:layout_width="match_parent"
+        android:layout_height="170dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/panel"
+        android:contentDescription="@string/wave_view_description"
+        android:padding="6dp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- the frequency, big, in the middle; tap it to type one -->
+    <LinearLayout
+        android:id="@+id/frequency_box"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="?android:attr/selectableItemBackground"
+        android:baselineAligned="true"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <TextView
+            android:id="@+id/frequency"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-light"
+            android:fontFeatureSettings="tnum"
+            android:includeFontPadding="false"
+            android:importantForAccessibility="no"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="76sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:text="@string/hz"
+            android:textColor="@color/accent"
+            android:textSize="30sp" />
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_marginStart="8dp"
+            android:alpha="0.6"
+            android:baselineAlignBottom="true"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_edit" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/wave_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- wave shape -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/wave_sine"
+            style="@style/Segment"
+            android:layout_marginEnd="4dp"
+            android:text="@string/wave_sine" />
+
+        <Button
+            android:id="@+id/wave_square"
+            style="@style/Segment"
+            android:layout_marginHorizontal="4dp"
+            android:text="@string/wave_square" />
+
+        <Button
+            android:id="@+id/wave_triangle"
+            style="@style/Segment"
+            android:layout_marginHorizontal="4dp"
+            android:text="@string/wave_triangle" />
+
+        <Button
+            android:id="@+id/wave_saw"
+            style="@style/Segment"
+            android:layout_marginStart="4dp"
+            android:text="@string/wave_saw" />
+    </LinearLayout>
+
+    <!-- frequency slider with fine-tune buttons either side -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="12dp"
+        android:layout_marginTop="22dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/minus"
+            style="@style/StepButton"
+            android:text="@string/minus_symbol" />
+
+        <SeekBar
+            android:id="@+id/slider"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:progressBackgroundTint="#FF55616C"
+            android:progressTint="@color/accent"
+            android:thumbTint="@color/accent" />
+
+        <Button
+            android:id="@+id/plus"
+            style="@style/StepButton"
+            android:text="@string/plus_symbol" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/min_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/scale_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/max_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- this app's own volume (the phone's volume buttons still set the overall level) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="18dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/volume"
+            android:src="@drawable/ic_volume" />
+
+        <SeekBar
+            android:id="@+id/volume"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:contentDescription="@string/volume"
+            android:progressBackgroundTint="#FF55616C"
+            android:progressTint="@color/wave"
+            android:thumbTint="@color/wave" />
+
+        <TextView
+            android:id="@+id/volume_text"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:fontFeatureSettings="tnum"
+            android:gravity="end"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="18dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/play"
+            style="@style/BigButton"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/play_button"
+            android:drawableStart="@drawable/ic_play"
+            android:drawableTint="@color/play_text"
+            android:text="@string/play"
+            android:textColor="@color/play_text" />
+
+        <Button
+            android:id="@+id/stop"
+            style="@style/BigButton"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/stop_button"
+            android:drawableStart="@drawable/ic_stop"
+            android:drawableTint="@color/stop_text"
+            android:text="@string/stop"
+            android:textColor="@color/stop_text" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Frequency Generator</string>
+    <string name="about">About</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="set">Set</string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>Plays a tone from 1 to 22,000 Hz as a sine, square, triangle or sawtooth wave. It keeps playing in the background, with Play and Stop in the notification.<br><br><a href="https://github.com/solutions418">github.com/solutions418</a><br><br>Free software under the GNU GPL v3. No ads, no tracking, no network access.]]></string>
+
+    <string name="wave_sine">Sine</string>
+    <string name="wave_square">Square</string>
+    <string name="wave_triangle">Triangle</string>
+    <string name="wave_saw">Sawtooth</string>
+    <string-array name="wave_names">
+        <item>@string/wave_sine</item>
+        <item>@string/wave_square</item>
+        <item>@string/wave_triangle</item>
+        <item>@string/wave_saw</item>
+    </string-array>
+    <string name="minus_symbol" translatable="false">−</string>
+    <string name="plus_symbol" translatable="false">+</string>
+
+    <string name="hz" translatable="false">Hz</string>
+    <string name="wave_label">%1$s wave</string>
+    <string name="frequency_description">%1$s hertz. Tap to type a frequency.</string>
+    <string name="wave_view_description">Animation of the wave</string>
+    <string name="minus_description">Down %1$s</string>
+    <string name="plus_description">Up %1$s</string>
+    <string name="scale_log_step">Log · step %1$s Hz</string>
+    <string name="scale_linear_step">Linear · step %1$s Hz</string>
+    <string name="volume">Volume</string>
+    <string name="play">Play</string>
+    <string name="playing">Playing</string>
+    <string name="stop">Stop</string>
+
+    <string name="type_title">Frequency</string>
+    <string name="type_message">Type a frequency in hertz, %1$s to %2$s.</string>
+    <string name="type_hint">Hz</string>
+    <string name="typed_clamped">Kept inside the slider range, %1$s to %2$s Hz. Change the range in Settings.</string>
+
+    <string name="channel_name">Tone</string>
+    <string name="channel_description">The icon and Play/Stop while the app is in the background</string>
+    <string name="notif_playing">Playing. Tap Stop to stop.</string>
+    <string name="notif_stopped">Stopped. Tap Play to start again.</string>
+
+    <string name="slider_range">Slider range</string>
+    <string name="slider_range_help">Anywhere from 1 to 22,000 Hz. A narrow range makes the slider finer.</string>
+    <string name="minimum">Minimum (Hz)</string>
+    <string name="maximum">Maximum (Hz)</string>
+    <string name="slider_scale">Slider movement</string>
+    <string name="slider_scale_help">Logarithmic gives each octave the same room on the slider, the way we hear pitch. Linear spaces hertz evenly.</string>
+    <string name="logarithmic">Logarithmic</string>
+    <string name="linear">Linear</string>
+    <string name="step">Plus/minus step</string>
+    <string name="step_help">How far each tap of − and + moves the frequency. Hold the button to keep going.</string>
+    <string name="step_hz">Step (Hz)</string>
+    <string name="step_error">Must be 0.1 to 10,000 Hz</string>
+    <string name="reset">Reset to defaults</string>
+</resources>

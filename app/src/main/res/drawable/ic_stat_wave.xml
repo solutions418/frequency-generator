@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- status bar icon: a sine wave -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M2.50,12.00 L2.90,10.73 3.29,9.51 3.69,8.39 4.08,7.40 4.48,6.60 4.88,5.99 5.27,5.62 5.67,5.50 6.06,5.62 6.46,5.99 6.85,6.60 7.25,7.40 7.65,8.39 8.04,9.51 8.44,10.73 8.83,12.00 9.23,13.27 9.62,14.49 10.02,15.61 10.42,16.60 10.81,17.40 11.21,18.01 11.60,18.38 12.00,18.50 12.40,18.38 12.79,18.01 13.19,17.40 13.58,16.60 13.98,15.61 14.38,14.49 14.77,13.27 15.17,12.00 15.56,10.73 15.96,9.51 16.35,8.39 16.75,7.40 17.15,6.60 17.54,5.99 17.94,5.62 18.33,5.50 18.73,5.62 19.12,5.99 19.52,6.60 19.92,7.40 20.31,8.39 20.71,9.51 21.10,10.73 21.50,12.00" />
+</vector>
